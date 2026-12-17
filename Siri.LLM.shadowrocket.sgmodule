@@ -1,10 +1,10 @@
-#!name=Siri 大模型
-#!desc=把 Siri 的通用问答和画图改成用你自己的大模型，写作工具和视觉智能也一并接管，每一项都能单独开关。支持 Grok / Claude / ChatGPT / Gemini / DeepSeek 和 OpenAI 兼容中转，设置面板里还能添加自己的服务商。密钥和模型名在设置面板里填写：iOS 设置 > 千问 > 反馈与申诉。
+#!name=苹果智能
+#!desc=将 Siri 通用问答、图像生成、写作工具与视觉智能统一接入 Google Gemini 模型，各项能力均可独立开关。密钥与模型名称可在「苹果智能」面板中配置（或前往 iOS 设置 > 千问 > 反馈与申诉打开）。
 #!author=baby
 #!system=ios
 #!category=AI
 #!version=1.6.2
-#!date=2026-12-18 02:01:54
+#!date=2026-12-18 03:20:00
 #!icon=https://raw.githubusercontent.com/githubdulong/Script/master/BabyBackup/icons/siri-llm.png
 
 [Script]
