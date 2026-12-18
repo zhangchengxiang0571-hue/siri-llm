@@ -39,7 +39,7 @@ CSP：`default-src 'none'; style-src 'nonce-…'; img-src data:; script-src 'non
 - `npm run build`：esbuild → 5 个 dist 脚本 + 5 个模块配置；用 `SCRIPT_BASE=https://raw.githubusercontent.com/zhangchengxiang0571-hue/siri-llm/main/dist` 产出正式 URL。
 - `dist/SiriLLM.web.js`：185,985 → 198,333 bytes（+12,348 B，+6.64%，仍 < 200,000 上限）。
 - `dist/SiriLLM.request.js` / `account` / `panel` / `image`：SHA-256 与基线完全一致（未动）。
-- `SiriLLM.mobileconfig`：52,357 → 257,749 bytes（内嵌 512×512 PNG 图标 178,327 B）。
+- `SiriLLM.mobileconfig`：52,357 → 161,901 bytes（内嵌 512×512 PNG 图标 111,579 B，来自用户提供的原图，仅裁边+缩放，不二次设计）。
 
 ## 2. 设计 Token（精确值）
 
